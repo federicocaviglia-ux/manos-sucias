@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============================================================
+       IDENTIDAD BÁSICA DEL SITIO
+  ============================================================= -->
+  <title>Entradas y pre-inscripción | Manos Sucias | Platea Joven</title>
+
+  <meta
+    name="description"
+    content="Pre-inscripción para salida teatral a Manos Sucias, en el marco de Platea Joven / Comedia Nacional. Fechas disponibles: miércoles 12 y 26 de agosto a las 18:00. Entradas a $100 por persona."
+  />
+
+  <meta
+    name="keywords"
+    content="Manos Sucias, Platea Joven, Comedia Nacional, Sala Verdi, teatro, educación, docentes, estudiantes, pre-inscripción, arte, filosofía, pedagogía, didáctica, pensamiento crítico, diseño gráfico, gastronomía, Montevideo, Uruguay"
+  />
+
+  <meta name="author" content="Federico Caviglia" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="Spanish" />
+
+  <!-- Cambiar cuando la web esté publicada -->
+  <link rel="canonical" href="https://TU-LINK-DE-LA-WEB.com/" />
+
+  <!-- ============================================================
+       OPEN GRAPH / WHATSAPP / FACEBOOK
+  ============================================================= -->
+  <meta property="og:locale" content="es_UY" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Pre-inscripción Manos Sucias" />
+  <meta property="og:title" content="Entradas y pre-inscripción | Manos Sucias" />
+  <meta
+    property="og:description"
+    content="Salida teatral por Platea Joven / Comedia Nacional. Fechas disponibles: miércoles 12 y 26 de agosto a las 18:00. Entradas a $100 por persona."
+  />
+
+  <!-- Cambiar cuando la web esté publicada -->
+  <meta property="og:url" content="https://TU-LINK-DE-LA-WEB.com/" />
+
+  <!-- La imagen debe estar publicada online junto con la web -->
+  <meta property="og:image" content="https://TU-LINK-DE-LA-WEB.com/preview-manos-sucias.jpg" />
+  <meta property="og:image:secure_url" content="https://TU-LINK-DE-LA-WEB.com/preview-manos-sucias.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Pre-inscripción abierta para salida teatral a Manos Sucias por Platea Joven" />
+
+  <!-- ============================================================
+       TWITTER / X CARD
+  ============================================================= -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Entradas y pre-inscripción | Manos Sucias" />
+  <meta
+    name="twitter:description"
+    content="Salida teatral por Platea Joven / Comedia Nacional. Completá la pre-inscripción y dejá expresado tu interés."
+  />
+  <meta name="twitter:image" content="https://TU-LINK-DE-LA-WEB.com/preview-manos-sucias.jpg" />
+
+  <!-- ============================================================
+       DATOS ESTRUCTURADOS / SCHEMA.ORG
+  ============================================================= -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalEvent",
+    "name": "Pre-inscripción para salida teatral a Manos Sucias",
+    "description": "Pre-inscripción para organizar una posible asistencia a la obra Manos Sucias en el marco del programa Platea Joven / Comedia Nacional.",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Sala Verdi",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Montevideo",
+        "addressCountry": "UY"
+      }
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "100",
+      "priceCurrency": "UYU",
+      "availability": "https://schema.org/LimitedAvailability",
+      "url": "https://TU-LINK-DE-LA-WEB.com/"
+    },
+    "organizer": {
+      "@type": "Person",
+      "name": "Federico Caviglia"
+    },
+    "performer": {
+      "@type": "PerformingGroup",
+      "name": "Comedia Nacional"
+    },
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "student, teacher"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --fondo: #0d0b0b;
+      --fondo-2: #171212;
+      --fondo-3: #231313;
+      --bordo: #6f1118;
+      --bordo-claro: #9a1c27;
+      --bordo-oscuro: #3b080c;
+      --dorado: #d6ad55;
+      --dorado-suave: #f0d58b;
+      --crema: #fff3d0;
+      --crema-2: #fff8ea;
+      --blanco: #ffffff;
+      --gris: #d8d0c4;
+      --gris-oscuro: #5b4c42;
+      --verde: #1f8f4d;
+      --azul: #17375e;
+      --sombra: rgba(0, 0, 0, 0.45);
+      --radio: 22px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--fondo);
+      color: var(--crema);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10, 8, 8, 0.96);
+      border-bottom: 1px solid rgba(214, 173, 85, 0.35);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+    }
+
+    .nav {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      color: var(--dorado-suave);
+      text-transform: uppercase;
+    }
+
+    .brand-icon {
+      font-size: 1.7rem;
+    }
+
+    .brand-text {
+      font-size: 0.95rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      font-family: Arial, sans-serif;
+      font-size: 0.92rem;
+      color: var(--gris);
+    }
+
+    .nav-links a {
+      opacity: 0.9;
+    }
+
+    .nav-links a:hover {
+      color: var(--dorado-suave);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 88px 20px 56px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at top, rgba(214, 173, 85, 0.20), transparent 28%),
+        radial-gradient(circle at left, rgba(111, 17, 24, 0.55), transparent 30%),
+        radial-gradient(circle at right, rgba(111, 17, 24, 0.42), transparent 30%),
+        linear-gradient(180deg, #130c0d 0%, #0d0b0b 78%);
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 150px;
+      background: linear-gradient(90deg, rgba(75, 8, 14, 0.95), rgba(75, 8, 14, 0.35), transparent);
+      opacity: 0.75;
+      pointer-events: none;
+    }
+
+    .hero::before {
+      left: 0;
+    }
+
+    .hero::after {
+      right: 0;
+      transform: scaleX(-1);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1080px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 8px 18px;
+      border: 1px solid rgba(214, 173, 85, 0.75);
+      border-radius: 999px;
+      color: var(--dorado-suave);
+      background: rgba(0, 0, 0, 0.28);
+      font-family: Arial, sans-serif;
+      font-size: 0.92rem;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(2.7rem, 7vw, 6.2rem);
+      line-height: 0.95;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--crema);
+      text-shadow: 0 6px 30px var(--sombra);
+      margin-bottom: 18px;
+    }
+
+    h1 span {
+      display: block;
+      color: var(--dorado-suave);
+    }
+
+    .obra {
+      display: inline-block;
+      margin: 12px 0 22px;
+      padding: 10px 24px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--bordo), var(--bordo-oscuro));
+      border: 1px solid rgba(214, 173, 85, 0.6);
+      color: var(--blanco);
+      font-size: clamp(1.25rem, 3vw, 2rem);
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .hero-text {
+      max-width: 820px;
+      margin: 0 auto 30px;
+      color: var(--gris);
+      font-family: Arial, sans-serif;
+      font-size: 1.06rem;
+    }
+
+    .hero-actions {
+      width: 100%;
+      max-width: 920px;
+      margin: 34px auto 52px;
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.42);
+      border: 1px solid rgba(214, 173, 85, 0.58);
+      border-radius: 18px;
+      padding: 20px 16px;
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25);
+    }
+
+    .card .icon {
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      color: var(--dorado-suave);
+      font-size: 1.15rem;
+      margin-bottom: 5px;
+    }
+
+    .card p {
+      font-family: Arial, sans-serif;
+      color: var(--blanco);
+      font-size: 0.95rem;
+    }
+
+    section {
+      padding: 76px 20px;
+    }
+
+    .section-light {
+      background: var(--crema-2);
+      color: #231616;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-title h2 {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      color: var(--bordo);
+      margin-bottom: 10px;
+      line-height: 1.05;
+    }
+
+    .section-title p {
+      font-family: Arial, sans-serif;
+      color: var(--gris-oscuro);
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .link-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 16px;
+    }
+
+    .link-grid-limpia {
+      grid-template-columns: repeat(4, minmax(150px, 1fr));
+      max-width: 1020px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .link-grid-limpia #calendarCard12 {
+      grid-column: 2;
+    }
+
+    .link-grid-limpia #calendarCard26 {
+      grid-column: 3;
+    }
+
+    .link-card {
+      min-height: 140px;
+      border: 1px solid rgba(111, 17, 24, 0.18);
+      border-radius: 18px;
+      background: #fffdf7;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 18px 12px;
+      text-align: center;
+      box-shadow: 0 12px 24px rgba(60, 20, 20, 0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .link-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 32px rgba(60, 20, 20, 0.14);
+    }
+
+    .link-card .icon {
+      font-size: 2.3rem;
+      color: var(--bordo);
+      margin-bottom: 10px;
+    }
+
+    .link-card span {
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      color: #2b1a1a;
+      font-size: 0.96rem;
+      line-height: 1.25;
+    }
+
+    .info-layout {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr 0.9fr;
+      gap: 22px;
+      margin-top: 42px;
+    }
+
+    .panel {
+      background: #fffdf7;
+      border-radius: var(--radio);
+      padding: 26px;
+      border: 1px solid rgba(111, 17, 24, 0.16);
+      box-shadow: 0 15px 30px rgba(60, 20, 20, 0.08);
+    }
+
+    .panel.destacado {
+      background: linear-gradient(135deg, #fff3c9, #fffaf0);
+      border-color: rgba(214, 173, 85, 0.65);
+    }
+
+    .panel h3 {
+      color: var(--bordo);
+      font-size: 1.45rem;
+      margin-bottom: 16px;
+    }
+
+    .panel ul {
+      padding-left: 18px;
+      font-family: Arial, sans-serif;
+      color: #2d2222;
+    }
+
+    .panel li {
+      margin-bottom: 8px;
+    }
+
+    .panel p {
+      font-family: Arial, sans-serif;
+      color: #2d2222;
+    }
+
+    .contexto {
+      background:
+        radial-gradient(circle at top, rgba(214, 173, 85, 0.13), transparent 26%),
+        linear-gradient(180deg, #130c0d, #0d0b0b);
+      color: var(--crema);
+    }
+
+    .contexto .section-title h2 {
+      color: var(--dorado-suave);
+    }
+
+    .contexto .section-title p {
+      color: var(--gris);
+    }
+
+    .texto-contexto {
+      max-width: 920px;
+      margin: 0 auto;
+      background: rgba(255, 243, 208, 0.06);
+      border: 1px solid rgba(214, 173, 85, 0.35);
+      border-radius: var(--radio);
+      padding: 30px;
+      font-family: Arial, sans-serif;
+      color: var(--gris);
+    }
+
+    .texto-contexto p {
+      margin-bottom: 16px;
+    }
+
+    .areas {
+      background: #fff8ea;
+      color: #231616;
+    }
+
+    .area-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .tag {
+      border: 1px solid rgba(111, 17, 24, 0.25);
+      background: #fffdf7;
+      color: #2b1a1a;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-family: Arial, sans-serif;
+      font-size: 0.95rem;
+      box-shadow: 0 8px 18px rgba(60, 20, 20, 0.07);
+    }
+
+    .benefits-section {
+      background: var(--fondo);
+    }
+
+    .benefits-section .section-title h2 {
+      color: var(--dorado-suave);
+    }
+
+    .benefits-section .section-title p {
+      color: var(--gris);
+    }
+
+    .benefits {
+      background: linear-gradient(135deg, var(--bordo-oscuro), var(--bordo));
+      color: var(--crema);
+      border-radius: 28px;
+      padding: 34px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+      margin-top: 35px;
+      box-shadow: 0 18px 34px rgba(0, 0, 0, 0.25);
+    }
+
+    .benefit {
+      border-left: 1px solid rgba(214, 173, 85, 0.45);
+      padding-left: 18px;
+      font-family: Arial, sans-serif;
+    }
+
+    .benefit:first-child {
+      border-left: none;
+      padding-left: 0;
+    }
+
+    .benefit strong {
+      display: block;
+      color: var(--dorado-suave);
+      margin-bottom: 5px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.15rem;
+    }
+
+    .cta {
+      background: #0a0808;
+      border-top: 1px solid rgba(214, 173, 85, 0.3);
+      border-bottom: 1px solid rgba(214, 173, 85, 0.3);
+    }
+
+    .cta h2 {
+      color: var(--crema);
+    }
+
+    .cta p {
+      color: var(--gris);
+    }
+
+    .button-row {
+      width: 100%;
+      max-width: 920px;
+      margin: 34px auto 0;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(210px, 1fr));
+      gap: 22px;
+      justify-content: center;
+      align-items: stretch;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 64px;
+      border-radius: 16px;
+      color: var(--blanco);
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.22);
+      transition: transform 0.2s ease, filter 0.2s ease;
+      text-align: center;
+      padding: 12px 18px;
+      cursor: pointer;
+    }
+
+    .button-row .btn {
+      width: 100%;
+      min-height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      filter: brightness(1.08);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--bordo), var(--bordo-oscuro));
+    }
+
+    .btn-whatsapp {
+      background: linear-gradient(135deg, #22a85a, #116b37);
+    }
+
+    .btn-map {
+      background: linear-gradient(135deg, #d6ad55, #9e7426);
+      color: #1e1511;
+    }
+
+    .btn-bus {
+      background: linear-gradient(135deg, #214d82, #10263f);
+    }
+
+    .btn-outline {
+      background: rgba(255, 243, 208, 0.08);
+      border-color: rgba(214, 173, 85, 0.55);
+      color: var(--crema);
+    }
+
+    .btn-entrada {
+      background: linear-gradient(135deg, #f0d58b, #d6ad55 45%, #9e7426);
+      color: #1d120b;
+      border: 2px solid rgba(255, 243, 208, 0.75);
+      min-height: 74px;
+      font-size: 1.04rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      box-shadow: 0 18px 36px rgba(214, 173, 85, 0.28), 0 0 0 1px rgba(59, 8, 12, 0.35) inset;
+    }
+
+    .btn-entrada:hover {
+      transform: translateY(-4px) scale(1.01);
+      filter: brightness(1.1);
+    }
+
+    .hero-actions {
+      width: 100%;
+      max-width: 920px;
+      margin: 34px auto 52px;
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .entrada-callout {
+      margin: 34px 0;
+      padding: 26px;
+      border-radius: 26px;
+      border: 2px solid rgba(214, 173, 85, 0.55);
+      background:
+        radial-gradient(circle at top left, rgba(214, 173, 85, 0.18), transparent 35%),
+        linear-gradient(135deg, rgba(111, 17, 24, 0.96), rgba(59, 8, 12, 0.96));
+      color: var(--crema);
+      box-shadow: 0 22px 44px rgba(0, 0, 0, 0.26);
+      text-align: center;
+    }
+
+    .entrada-callout h3 {
+      color: var(--dorado-suave);
+      font-size: 1.65rem;
+      margin-bottom: 8px;
+    }
+
+    .entrada-callout p {
+      max-width: 760px;
+      margin: 0 auto 18px;
+      font-family: Arial, sans-serif;
+      color: var(--gris);
+    }
+
+    .entrada-callout .btn {
+      width: min(100%, 520px);
+      margin: 0 auto;
+    }
+
+    .entrada-strip {
+      margin: 28px 0;
+      padding: 18px;
+      border-radius: 20px;
+      background: rgba(214, 173, 85, 0.14);
+      border: 1px dashed rgba(214, 173, 85, 0.65);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      font-family: Arial, sans-serif;
+    }
+
+    .entrada-strip strong {
+      color: var(--dorado-suave);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.18rem;
+    }
+
+    .entrada-strip p {
+      color: var(--gris);
+      margin-top: 4px;
+    }
+
+    .entrada-strip .btn {
+      min-width: 280px;
+    }
+
+    .sticky-entrada {
+      position: fixed;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      z-index: 150;
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 16px;
+      border-radius: 20px;
+      background: rgba(10, 8, 8, 0.94);
+      border: 1px solid rgba(214, 173, 85, 0.55);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.42);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      font-family: Arial, sans-serif;
+    }
+
+    .sticky-entrada span {
+      color: var(--crema);
+      font-weight: bold;
+    }
+
+    .sticky-entrada small {
+      display: block;
+      color: var(--gris);
+      font-weight: normal;
+      margin-top: 2px;
+    }
+
+    .sticky-entrada .btn {
+      min-height: 52px;
+      min-width: 250px;
+      padding: 10px 14px;
+      font-size: 0.92rem;
+    }
+
+
+    .registro-guia {
+      margin-top: 40px;
+      background: rgba(255, 243, 208, 0.06);
+      border: 1px solid rgba(214, 173, 85, 0.35);
+      border-radius: 24px;
+      padding: 26px;
+      font-family: Arial, sans-serif;
+      color: var(--gris);
+    }
+
+    .registro-guia h3 {
+      color: var(--dorado-suave);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.55rem;
+      margin-bottom: 12px;
+    }
+
+    .registro-guia ol {
+      padding-left: 22px;
+    }
+
+    .registro-guia li {
+      margin-bottom: 10px;
+    }
+
+    .referencias {
+      background: var(--crema-2);
+      color: #231616;
+    }
+
+    .referencias-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .referencia-card {
+      background: #fffdf7;
+      border: 1px solid rgba(111, 17, 24, 0.15);
+      border-radius: 20px;
+      padding: 22px;
+      box-shadow: 0 12px 24px rgba(60, 20, 20, 0.08);
+    }
+
+    .referencia-card h3 {
+      color: var(--bordo);
+      margin-bottom: 10px;
+    }
+
+    .referencia-card p {
+      font-family: Arial, sans-serif;
+      color: #3a2b2b;
+      margin-bottom: 14px;
+    }
+
+    .referencia-card a {
+      font-family: Arial, sans-serif;
+      color: var(--bordo);
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: var(--dorado-suave);
+      font-family: Arial, sans-serif;
+      font-size: 0.95rem;
+      background: #070606;
+    }
+
+    .small-note {
+      margin-top: 12px;
+      font-size: 0.88rem;
+      color: #7e6d5c;
+      font-family: Arial, sans-serif;
+    }
+
+    .hidden-for-seo {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+
+    @media (max-width: 980px) {
+      .cards,
+      .link-grid,
+      .info-layout,
+      .benefits,
+      .referencias-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .link-grid-limpia #calendarCard12,
+      .link-grid-limpia #calendarCard26 {
+        grid-column: auto;
+      }
+
+      .button-row {
+        max-width: 560px;
+        grid-template-columns: 1fr;
+      }
+
+      .entrada-strip {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+      }
+
+      .entrada-strip .btn {
+        min-width: 0;
+        width: 100%;
+      }
+
+      .nav {
+        flex-direction: column;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .hero {
+        min-height: initial;
+        padding-top: 72px;
+      }
+
+      .cards,
+      .link-grid,
+      .info-layout,
+      .benefits,
+      .referencias-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .button-row {
+        max-width: 420px;
+        grid-template-columns: 1fr;
+      }
+
+      .hero::before,
+      .hero::after {
+        width: 70px;
+        opacity: 0.38;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .brand-text {
+        font-size: 0.8rem;
+      }
+
+      .card {
+        padding: 18px 14px;
+      }
+
+      .sticky-entrada {
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .sticky-entrada .btn {
+        width: 100%;
+        min-width: 0;
+      }
+
+      .benefit {
+        border-left: none;
+        border-top: 1px solid rgba(214, 173, 85, 0.35);
+        padding-left: 0;
+        padding-top: 14px;
+      }
+
+      .benefit:first-child {
+        border-top: none;
+        padding-top: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hidden-for-seo">
+    Pre-inscripción para salida teatral a Manos Sucias por Platea Joven y Comedia Nacional.
+    Propuesta dirigida a docentes, estudiantes, grupos educativos, instituciones de formación docente,
+    UTU, Secundaria, INET, IPA, Misiones Pedagógicas, áreas de arte, filosofía, pedagogía, didáctica,
+    idioma español, escritura, pensamiento crítico, diseño gráfico, web y gastronomía.
+  </div>
+
+  <header class="topbar">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-icon">🎭</span>
+        <span class="brand-text">Platea Joven | Manos Sucias</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#incluye">Información útil</a>
+        <a href="#contexto">Contexto</a>
+        <a href="#areas">Áreas</a>
+        <a href="#registro">Registro</a>
+        <a href="#entradas">Entradas</a>
+        <a href="#referencias">Referencias</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <div class="eyebrow">Propuesta centralizada de pre-inscripción</div>
+
+        <h1>
+          Manos
+          <span>Sucias</span>
+        </h1>
+
+        <div class="obra">Salida teatral – Platea Joven / Comedia Nacional</div>
+
+        <p class="hero-text">
+          Este sitio reúne en un único enlace la información necesaria para relevar interés,
+          organizar posibles grupos, solicitar una o más entradas y facilitar la comunicación
+          con docentes, estudiantes, instituciones y Comedia Nacional.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-entrada" id="ctaHeroFormulario" href="#" target="_blank" rel="noopener">
+            🎟️ Pedir entradas ahora
+          </a>
+          <a class="btn btn-outline" href="#incluye">
+            Ver información útil
+          </a>
+        </div>
+
+        <div class="cards" aria-label="Información principal de la salida">
+          <article class="card">
+            <div class="icon">📅</div>
+            <h3>Fechas disponibles</h3>
+            <p>Miércoles 12 de agosto – 18:00<br>Miércoles 26 de agosto – 18:00</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">📍</div>
+            <h3>Lugar</h3>
+            <p>Sala Verdi</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🎟️</div>
+            <h3>Entradas</h3>
+            <p>$100 por persona</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">⏱️</div>
+            <h3>Duración aproximada</h3>
+            <p>90 minutos</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-light" id="incluye">
+      <div class="container">
+        <div class="section-title">
+          <h2>Todo en un solo link</h2>
+          <p>
+            La idea es que cada persona interesada pueda acceder rápidamente al formulario de pre-inscripción,
+            WhatsApp, la ubicación, el recorrido para llegar y los eventos de calendario disponibles.
+          </p>
+        </div>
+
+        <div class="link-grid link-grid-limpia">
+          <a class="link-card" id="formCard" href="#" target="_blank" rel="noopener">
+            <div class="icon">📝</div>
+            <span>Formulario de<br>pre-inscripción</span>
+          </a>
+
+          <a class="link-card" id="whatsappCard" href="#" target="_blank" rel="noopener">
+            <div class="icon">💬</div>
+            <span>WhatsApp</span>
+          </a>
+
+          <a class="link-card" id="mapsCard" href="#" target="_blank" rel="noopener">
+            <div class="icon">📍</div>
+            <span>Ubicación en<br>Google Maps</span>
+          </a>
+
+          <a class="link-card" id="comoIrCard" href="#" target="_blank" rel="noopener">
+            <div class="icon">🚌</div>
+            <span>Cómo ir<br>IMM</span>
+          </a>
+
+          <a class="link-card" id="calendarCard12" href="#" target="_blank" rel="noopener">
+            <div class="icon">🗓️</div>
+            <span>Calendar<br>12 de agosto</span>
+          </a>
+
+          <a class="link-card" id="calendarCard26" href="#" target="_blank" rel="noopener">
+            <div class="icon">🗓️</div>
+            <span>Calendar<br>26 de agosto</span>
+          </a>
+        </div>
+
+        <div class="entrada-callout" id="entradas">
+          <h3>¿Querés ir? Dejá registrada tu intención de entradas</h3>
+          <p>Este es el paso clave para medir cuántas entradas se necesitan. Aunque todavía sea pre-inscripción, completar el formulario ayuda a consultar cupos y ordenar los grupos.</p>
+          <a class="btn btn-entrada" id="ctaInfoFormulario" href="#" target="_blank" rel="noopener">
+            🎟️ Completar intención de entradas pedidos
+          </a>
+        </div>
+
+        <div class="info-layout">
+          <article class="panel">
+            <h3>Campos del registro</h3>
+            <ul>
+              <li>Nombre y apellido</li>
+              <li>Mail confirmado</li>
+              <li>Celular de contacto</li>
+              <li>Institución o espacio</li>
+              <li>Fecha de preferencia</li>
+              <li>Cantidad de entradas solicitadas: 1 o más</li>
+              <li>Detalle de estudiantes, docentes y acompañantes</li>
+              <li>Áreas de interés pedagógico</li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <h3>Instituciones / espacios posibles</h3>
+            <ul>
+              <li>INET</li>
+              <li>UTU Palermo</li>
+              <li>UTU Lavalleja</li>
+              <li>Colón</li>
+              <li>CEA 354</li>
+              <li>Secundaria</li>
+              <li>IPA</li>
+              <li>Grupos del interior</li>
+              <li>Misiones Pedagógicas</li>
+              <li>Otra</li>
+            </ul>
+          </article>
+
+          <article class="panel destacado">
+            <h3>Importante</h3>
+            <p>
+              Esta es una <strong>pre-inscripción</strong>. Completar el formulario
+              releva interés, pero no asegura cupo automáticamente.
+            </p>
+            <p class="small-note">
+              La reserva final depende de la disponibilidad confirmada por Comedia Nacional.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contexto" id="contexto">
+      <div class="container">
+        <div class="section-title">
+          <h2>Sentido de la propuesta</h2>
+          <p>
+            La salida teatral puede funcionar como una experiencia cultural,
+            pedagógica y formativa que atraviesa distintas áreas.
+          </p>
+        </div>
+
+        <div class="texto-contexto">
+          <p>
+            La pre-inscripción busca ordenar el interés de docentes, estudiantes,
+            referentes y grupos que quieran participar de una salida teatral a
+            <strong>Manos Sucias</strong>, en el marco de <strong>Platea Joven</strong>.
+            El objetivo no es confirmar cupos automáticamente, sino reunir información
+            clara para consultar disponibilidad y organizar la participación de manera responsable.
+          </p>
+
+          <p>
+            La obra puede abordarse desde el arte, la filosofía, la pedagogía, la didáctica,
+            el idioma español, la escritura, el pensamiento crítico, el diseño gráfico y web,
+            la gastronomía y otras áreas de formación. El teatro permite trabajar la experiencia,
+            la sensibilidad, la puesta en escena, el cuerpo, la palabra, la imagen, el conflicto,
+            la interpretación y el vínculo con la actualidad.
+          </p>
+
+          <p>
+            La centralización en una web permite compartir un único enlace, facilitar la inscripción,
+            organizar los datos en una hoja de cálculo, mejorar la comunicación y presentar a
+            Comedia Nacional una propuesta más clara, ordenada y medible.
+          </p>
+
+          <div class="entrada-strip">
+            <div>
+              <strong>Para saber si hay grupo, necesitamos números.</strong>
+              <p>Completá la intención de entradas aunque todavía estés coordinando detalles.</p>
+            </div>
+            <a class="btn btn-entrada" id="ctaContextoFormulario" href="#" target="_blank" rel="noopener">
+              🎟️ Registrar entradas
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="areas" id="areas">
+      <div class="container">
+        <div class="section-title">
+          <h2>Áreas y enfoques posibles</h2>
+          <p>
+            La actividad puede ser aprovechada por distintos espacios educativos,
+            no solo como asistencia a una función, sino como punto de partida
+            para pensar, escribir, diseñar, conversar y producir.
+          </p>
+        </div>
+
+        <div class="area-tags">
+          <span class="tag">Arte</span>
+          <span class="tag">Diseño Gráfico y Web</span>
+          <span class="tag">Filosofía</span>
+          <span class="tag">Pedagogía</span>
+          <span class="tag">Didáctica</span>
+          <span class="tag">Idioma Español</span>
+          <span class="tag">Literatura</span>
+          <span class="tag">Escritura</span>
+          <span class="tag">Pensamiento Crítico</span>
+          <span class="tag">Pedagogías Activas</span>
+          <span class="tag">Gastronomía</span>
+          <span class="tag">Alquimia simbólica</span>
+          <span class="tag">Misiones Pedagógicas</span>
+          <span class="tag">Formación Docente</span>
+          <span class="tag">Otras</span>
+        </div>
+
+        <div class="entrada-callout">
+          <h3>Recordatorio importante</h3>
+          <p>La cantidad de entradas pedidos permite dimensionar la salida, consultar disponibilidad y organizar la participación.</p>
+          <a class="btn btn-entrada" id="ctaAreasFormulario" href="#" target="_blank" rel="noopener">
+            🎟️ Completar intención de entradas
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits-section" id="ventajas">
+      <div class="container">
+        <div class="section-title">
+          <h2>Ventajas de centralizar todo</h2>
+          <p>
+            La web no solo informa: también ayuda a difundir, registrar, ordenar,
+            compartir y sostener la propuesta en medios digitales.
+          </p>
+        </div>
+
+        <div class="benefits">
+          <div class="benefit">
+            <strong>Ordena la información</strong>
+            Evita respuestas dispersas por WhatsApp, correo o conversaciones sueltas.
+          </div>
+
+          <div class="benefit">
+            <strong>Facilita la difusión</strong>
+            Permite compartir un único enlace con docentes, estudiantes y grupos.
+          </div>
+
+          <div class="benefit">
+            <strong>Permite medir interés</strong>
+            Ayuda a saber cuántas personas podrían participar en cada fecha.
+          </div>
+
+          <div class="benefit">
+            <strong>Mejora la comunicación</strong>
+            Facilita enviar datos claros a Comedia Nacional para consultar cupos.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="registro">
+      <div class="container">
+        <div class="section-title">
+          <h2>Completar la pre-inscripción</h2>
+          <p>
+            Podés solicitar una o más entradas. El formulario permite indicar
+            si la inscripción es individual o si corresponde a un grupo.
+          </p>
+        </div>
+
+        <div class="button-row" id="contacto">
+          <a class="btn btn-entrada" id="btnFormulario" href="#" target="_blank" rel="noopener">
+            🎟️ Completar intención de entradas
+          </a>
+
+          <a class="btn btn-map" id="btnMapa" href="#" target="_blank" rel="noopener">
+            📍 Ver mapa
+          </a>
+
+          <a class="btn btn-bus" id="btnComoIr" href="#" target="_blank" rel="noopener">
+            🚌 Cómo ir IMM
+          </a>
+        </div>
+
+        <div class="entrada-callout">
+          <h3>Dejá el pedido registrado</h3>
+          <p>El formulario permite contar entradas, priorizar fechas y coordinar grupos de manera ordenada.</p>
+          <a class="btn btn-entrada" id="ctaFinalFormulario" href="#" target="_blank" rel="noopener">
+            🎟️ Ir al formulario de entradas
+          </a>
+        </div>
+
+        <div class="registro-guia">
+          <h3>Guía rápida para el registro</h3>
+          <ol>
+            <li>Completá nombre, apellido, mail confirmado y celular de contacto.</li>
+            <li>Indicá tu institución o espacio de pertenencia.</li>
+            <li>Elegí fecha de preferencia: 12 de agosto, 26 de agosto o cualquiera de las dos.</li>
+            <li>Indicá cuántas entradas solicitás en total.</li>
+            <li>Aclarar si se trata de inscripción individual o de grupo.</li>
+            <li>Si corresponde, detallar cantidad de estudiantes, docentes y acompañantes.</li>
+            <li>Seleccionar áreas de interés: arte, filosofía, pedagogía, diseño, gastronomía u otras.</li>
+            <li>Revisar bien el mail y el celular antes de enviar.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="referencias" id="referencias">
+      <div class="container">
+        <div class="section-title">
+          <h2>Referencias y recursos conectados</h2>
+          <p>
+            Esta sección permite cruzar la web con recursos externos útiles:
+            formulario, mapas, transporte, calendario, información oficial y materiales.
+          </p>
+        </div>
+
+        <div class="referencias-grid">
+          <article class="referencia-card">
+            <h3>Formulario de pre-inscripción</h3>
+            <p>
+              Permite relevar interés, ordenar grupos, registrar fecha de preferencia
+              y reunir datos de contacto para la coordinación.
+            </p>
+            <a id="refFormulario" href="#" target="_blank" rel="noopener">Abrir formulario de entradas</a>
+          </article>
+
+          <article class="referencia-card">
+            <h3>Ubicación y transporte</h3>
+            <p>
+              La web enlaza a Google Maps y a la herramienta Cómo ir de la
+              Intendencia de Montevideo para facilitar el traslado.
+            </p>
+            <a id="refMapa" href="#" target="_blank" rel="noopener">Ver ubicación</a>
+          </article>
+
+          <article class="referencia-card">
+            <h3>Calendario</h3>
+            <p>
+              Se incluyen enlaces simples para agregar cada fecha tentativa
+              al calendario personal.
+            </p>
+            <a id="refCalendar12" href="#" target="_blank" rel="noopener">Agregar 12 de agosto</a>
+            <a id="refCalendar26" href="#" target="_blank" rel="noopener">Agregar 26 de agosto</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="sticky-entrada" aria-label="Acceso rápido al formulario de entradas">
+    <span>🎟️ ¿Ya completaste tu intención de entradas?<small>Ayuda a medir cupos y organizar la salida.</small></span>
+    <a class="btn btn-entrada" id="stickyFormulario" href="#" target="_blank" rel="noopener">Completar intención</a>
+  </div>
+
+  <footer>
+    Gracias por impulsar el acceso al teatro y la formación cultural de nuestras juventudes.
+  </footer>
+
+  <script>
+    /*
+      ============================================================
+      CONFIGURACIÓN PRINCIPAL DEL PROYECTO
+      ============================================================
+
+      Cambiar solamente los valores de CONFIG cuando tengas los enlaces reales.
+
+      ESTRUCTURA RECOMENDADA DE CARPETA:
+
+      manosSucias1/
+      │
+      ├── index.html
+      ├── preview-manos-sucias.jpg
+      ├── flyer-manos-sucias.jpg
+      ├── robots.txt
+      └── sitemap.xml
+
+      IMPORTANTE:
+      Para que WhatsApp muestre miniatura, la web y la imagen
+      preview-manos-sucias.jpg tienen que estar publicadas online.
+    */
+
+    const CONFIG = {
+      FORMULARIO: "https://forms.gle/n33ck9aHQGKUfP5i8",
+      WHATSAPP: "https://wa.me/?text=Hola%2C%20quiero%20consultar%20por%20la%20pre-inscripci%C3%B3n%20para%20la%20salida%20teatral%20Manos%20Sucias.",
+      GOOGLE_MAPS: "https://www.google.com/maps/search/?api=1&query=Sala%20Verdi%20Soriano%20914%20Montevideo%20Uruguay",
+      COMO_IR_IMM: "https://m.montevideo.gub.uy/comoir/",
+      GOOGLE_CALENDAR_12: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Manos%20Sucias%20-%20Platea%20Joven&dates=20260812T180000/20260812T193000&ctz=America/Montevideo&details=Salida%20teatral%20a%20Manos%20Sucias%20en%20Sala%20Verdi.%20Actividad%20tentativa%20en%20el%20marco%20de%20Platea%20Joven.%20La%20reserva%20final%20depende%20de%20confirmaci%C3%B3n.&location=Sala%20Verdi%2C%20Soriano%20914%2C%20Montevideo%2C%20Uruguay",
+      GOOGLE_CALENDAR_26: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Manos%20Sucias%20-%20Platea%20Joven&dates=20260826T180000/20260826T193000&ctz=America/Montevideo&details=Salida%20teatral%20a%20Manos%20Sucias%20en%20Sala%20Verdi.%20Actividad%20tentativa%20en%20el%20marco%20de%20Platea%20Joven.%20La%20reserva%20final%20depende%20de%20confirmaci%C3%B3n.&location=Sala%20Verdi%2C%20Soriano%20914%2C%20Montevideo%2C%20Uruguay"
+    };
+
+    function prepararEnlaces() {
+      asignarLink("formCard", CONFIG.FORMULARIO);
+      asignarLink("btnFormulario", CONFIG.FORMULARIO);
+      asignarLink("refFormulario", CONFIG.FORMULARIO);
+      asignarLink("ctaHeroFormulario", CONFIG.FORMULARIO);
+      asignarLink("ctaInfoFormulario", CONFIG.FORMULARIO);
+      asignarLink("ctaContextoFormulario", CONFIG.FORMULARIO);
+      asignarLink("ctaAreasFormulario", CONFIG.FORMULARIO);
+      asignarLink("ctaFinalFormulario", CONFIG.FORMULARIO);
+      asignarLink("stickyFormulario", CONFIG.FORMULARIO);
+
+      asignarLink("whatsappCard", CONFIG.WHATSAPP);
+      asignarLink("mapsCard", CONFIG.GOOGLE_MAPS);
+      asignarLink("btnMapa", CONFIG.GOOGLE_MAPS);
+      asignarLink("refMapa", CONFIG.GOOGLE_MAPS);
+
+      asignarLink("comoIrCard", CONFIG.COMO_IR_IMM);
+      asignarLink("btnComoIr", CONFIG.COMO_IR_IMM);
+
+      asignarLink("calendarCard12", CONFIG.GOOGLE_CALENDAR_12);
+      asignarLink("calendarCard26", CONFIG.GOOGLE_CALENDAR_26);
+      asignarLink("refCalendar12", CONFIG.GOOGLE_CALENDAR_12);
+      asignarLink("refCalendar26", CONFIG.GOOGLE_CALENDAR_26);
+    }
+
+    function asignarLink(id, url) {
+      const elemento = document.getElementById(id);
+      if (!elemento) return;
+      elemento.href = url;
+    }
+
+    prepararEnlaces();
+  </script>
+
+</body>
+</html>
